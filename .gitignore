@@ -1,0 +1,10 @@
+# AutoCAD overrides
+*.bak
+*.sv$
+*.ac$
+*.dmp
+*.err
+
+# OS generated files
+.DS_Store
+Thumbs.db
